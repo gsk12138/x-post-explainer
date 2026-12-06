@@ -92,7 +92,7 @@ https://gsk12138.github.io/x-post-explainer/
 3. 若 **Settings → Actions → General** 里 Actions 是关闭的，改成允许运行。
 4. 若 **Settings → Environments** 里 `github-pages` 在等批准，批准这一次部署。
 
-然后在 **Actions** 里重跑 “Deploy GitHub Pages”，或再推一次 `main`。
+然后在 **Actions** 里重跑 “Deploy GitHub Pages”，或再推一次 `main`。Source 设成 GitHub Actions 之后，之后每次推到 `main` 都会重新部署。
 
 ---
 
