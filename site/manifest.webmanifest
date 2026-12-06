@@ -1,0 +1,19 @@
+{
+  "name": "帖解 · X 英文帖子中文解读器",
+  "short_name": "帖解",
+  "description": "把 X 上的英文帖子读成用得上的中文。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "zh-Hans",
+  "background_color": "#efeae1",
+  "theme_color": "#efeae1",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
